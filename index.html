@@ -1,0 +1,1250 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حاضنة الأعمال الجامعية - جامعة محمد بوضياف المسيلة</title>
+    <meta name="description"
+        content="حاضنة الأعمال الجامعية لجامعة محمد بوضياف المسيلة. أول حاضنة جامعية في الجزائر لدعم المشاريع الابتكارية وريادة الأعمال.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0ea5e9',
+                            600: '#0284c7', /* Dark Blue */
+                            700: '#0369a1',
+                            900: '#0c4a6e',
+                        },
+                        secondary: '#38bdf8', /* Light Blue Accent */
+                        gray: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            200: '#bae6fd',
+                            300: '#7dd3fc',
+                            400: '#38bdf8',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                            800: '#075985',
+                            900: '#0c4a6e',
+                            950: '#082f49',
+                        },
+                    },
+                    fontFamily: {
+                        sans: ['Cairo', 'sans-serif'],
+                        orbitron: ['Orbitron', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- AOS CSS for Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- GLightbox CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" />
+</head>
+
+<body
+    class="font-sans text-gray-800 dark:text-gray-200 antialiased bg-transparent dark:bg-transparent selection:bg-primary-600 selection:text-white overflow-x-hidden relative transition-colors duration-300">
+
+    <!-- Vanta Dynamic Background -->
+    <div class="fixed inset-0 pointer-events-none z-[-1]" id="vanta-bg"></div>
+
+    <!-- Ambient Background Shapes (Dynamic but subtle) -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+        <div
+            class="absolute top-[10%] right-[5%] w-96 h-96 bg-primary-400 rounded-full mix-blend-multiply opacity-[0.07] animate-blob">
+        </div>
+        <div
+            class="absolute top-[20%] left-[10%] w-96 h-96 bg-secondary rounded-full mix-blend-multiply opacity-[0.07] animate-blob animation-delay-2000">
+        </div>
+        <div
+            class="absolute -bottom-32 left-[20%] w-96 h-96 bg-blue-400 rounded-full mix-blend-multiply opacity-[0.07] animate-blob animation-delay-4000">
+        </div>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header id="header" class="fixed w-full z-50 transition-all duration-300 bg-white/95 backdrop-blur-md dark:bg-gray-900/95 shadow-sm border-b border-gray-100 dark:border-gray-800">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <a href="#" class="flex items-center gap-3 group transform hover:scale-105 transition-transform duration-300">
+                        <img src="https://h.top4top.io/p_3776lgyu61.jpg" alt="Logo" class="h-12 w-auto">
+                        <div class="flex flex-col">
+                            <span class="text-primary-900 dark:text-white font-extrabold text-xl leading-none group-hover:text-secondary transition-colors"
+                                data-i18n-key="logo_title">حاضنة الأعمال</span>
+                            <span class="text-secondary font-bold text-xs tracking-wider"
+                                data-i18n-key="logo_subtitle">جامعة المسيلة</span>
+                        </div>
+                    </a>
+                </div>
+                
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex space-x-8 space-x-reverse items-center">
+                    <a href="#home" class="text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-secondary font-semibold transition-all hover:-translate-y-0.5"
+                        data-i18n-key="nav_home">الرئيسية</a>
+                    <a href="#about" class="text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-secondary font-semibold transition-all hover:-translate-y-0.5"
+                        data-i18n-key="nav_about">عن الحاضنة</a>
+                    <a href="#services" class="text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-secondary font-semibold transition-all hover:-translate-y-0.5"
+                        data-i18n-key="nav_services">الخدمات</a>
+                    <a href="#workspace" class="text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-secondary font-semibold transition-all hover:-translate-y-0.5"
+                        data-i18n-key="nav_workspace">فضاء العمل</a>
+                    <a href="#programs" class="text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-secondary font-semibold transition-all hover:-translate-y-0.5"
+                        data-i18n-key="nav_programs">البرامج</a>
+                    <a href="#team" class="text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-secondary font-semibold transition-all hover:-translate-y-0.5"
+                        data-i18n-key="nav_team">فريق العمل</a>
+                    <a href="#contact" class="text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-secondary font-semibold transition-all hover:-translate-y-0.5"
+                        data-i18n-key="nav_contact">اتصل بنا</a>
+                </nav>
+                
+                <div class="flex items-center gap-3">
+                    <!-- CTA Button -->
+                    <div class="hidden md:block">
+                        <a href="#contact"
+                            class="px-6 py-2.5 bg-gradient-to-r from-primary-600 to-primary-800 text-white font-semibold rounded-full hover:from-primary-700 hover:to-primary-900 transition-all shadow-md hover:shadow-xl transform hover:-translate-y-1 inline-block"
+                            data-i18n-key="cta_register">سجل مشروعك</a>
+                    </div>
+                    
+                    <!-- Language & Theme Switcher -->
+                    <div class="flex items-center gap-2">
+                        <button id="theme-toggle"
+                            class="flex items-center justify-center w-10 h-10 text-xl bg-gray-100 text-primary-900 rounded-full hover:bg-white hover:shadow-md transform hover:scale-110 transition-all border border-gray-200 dark:bg-gray-800 dark:border-gray-700 dark:text-gray-300 dark:hover:bg-gray-700">
+                            <i class="fa-solid fa-moon"></i>
+                        </button>
+                        <button id="lang-toggle"
+                            class="flex items-center gap-2 px-4 py-2 text-sm font-bold bg-gray-100 text-primary-900 rounded-full hover:bg-white hover:shadow-md transform hover:scale-105 transition-all border border-gray-200 dark:bg-gray-800 dark:border-gray-700 dark:text-gray-300 dark:hover:bg-gray-700">
+                            <i class="fa-solid fa-globe group-hover:rotate-180 transition-transform duration-500"></i>
+                            <span id="lang-text" class="hidden sm:inline">English</span>
+                        </button>
+                    </div>
+
+                    <!-- Mobile menu button -->
+                    <div class="md:hidden flex items-center">
+                        <button id="mobile-menu-btn" class="text-gray-600 dark:text-gray-300 hover:text-primary-600 focus:outline-none p-2 transform hover:scale-110 transition-transform"><i
+                                class="fa-solid fa-bars text-2xl"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-gray-900 border-t border-gray-100 dark:border-gray-800 absolute w-full shadow-lg">
+            <div class="px-4 pt-2 pb-6 space-y-2">
+                <a href="#home"
+                    class="block px-3 py-2 text-base font-semibold text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-secondary rounded-md"
+                    data-i18n-key="nav_home">الرئيسية</a>
+                <a href="#about"
+                    class="block px-3 py-2 text-base font-semibold text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-secondary rounded-md"
+                    data-i18n-key="nav_about">عن الحاضنة</a>
+                <a href="#services"
+                    class="block px-3 py-2 text-base font-semibold text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-secondary rounded-md"
+                    data-i18n-key="nav_services">الخدمات</a>
+                <a href="#workspace"
+                    class="block px-3 py-2 text-base font-semibold text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-secondary rounded-md"
+                    data-i18n-key="nav_workspace">فضاء العمل</a>
+                <a href="#programs"
+                    class="block px-3 py-2 text-base font-semibold text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-secondary rounded-md"
+                    data-i18n-key="nav_programs">البرامج</a>
+                <a href="#team"
+                    class="block px-3 py-2 text-base font-semibold text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-secondary rounded-md"
+                    data-i18n-key="nav_team">فريق العمل</a>
+                <a href="#contact"
+                    class="block px-3 py-2 text-base font-semibold text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-secondary rounded-md"
+                    data-i18n-key="nav_contact">اتصل بنا</a>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden bg-white dark:bg-gray-900 transition-colors duration-300">
+        <div class="absolute inset-0 z-0">
+            <!-- Particles JS Container -->
+            <div id="particles-js" class="absolute inset-0 opacity-20 z-10 pointer-events-none"></div>
+            <!-- Decorative background pattern -->
+            <div
+                class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1556761175-5973dc0f32d7?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80')] bg-cover bg-center opacity-5">
+            </div>
+        </div>
+
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/2" data-aos="fade-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary-50 dark:bg-gray-800 text-primary-700 dark:text-primary-100 font-semibold text-sm mb-6 border border-primary-100 dark:border-gray-700 transform hover:-translate-y-1 transition-transform shadow-sm"
+                        data-i18n-key="hero_badge">
+                        <i class="fa-solid fa-medal text-secondary"></i>
+                        أول حاضنة جامعية موسومة في الجزائر
+                    </div>
+                    <h1 class="text-4xl md:text-6xl font-extrabold text-gray-900 dark:text-white leading-loose mb-6"
+                        data-i18n-key="hero_title">
+                        حوّل فكرتك إلى <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary-600 to-secondary animate-pulse"> مشروع ناشئ </span> ناجح
+                    </h1>
+                    <p class="text-lg text-gray-600 dark:text-gray-300 mb-8 max-w-2xl leading-relaxed" data-i18n-key="hero_subtitle">
+                        نقدم لك بيئة متكاملة تدعم الابتكار وريادة الأعمال، من خلال التكوين والإرشاد وتوفير فضاءات العمل،
+                        لمساعدتك في تحقيق فكرتك وتجسيدها على أرض الواقع.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#contact"
+                            class="px-8 py-4 bg-gradient-to-r from-primary-600 to-primary-800 text-white font-bold rounded-lg hover:from-primary-700 hover:to-primary-900 shadow-md hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 text-center flex items-center justify-center gap-2 relative overflow-hidden group">
+                            <span class="absolute w-0 h-0 transition-all duration-500 ease-out bg-white rounded-full group-hover:w-56 group-hover:h-56 opacity-10"></span>
+                            <span class="relative z-10 flex items-center gap-2" data-i18n-key="hero_cta_start">ابدأ
+                                مشروعك الآن <i
+                                    class="fa-solid fa-arrow-left text-sm group-hover:-translate-x-2 transition-transform duration-300"></i></span>
+                        </a>
+                        <a href="#about"
+                            class="px-8 py-4 bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 text-gray-700 dark:text-gray-200 font-bold rounded-lg hover:bg-gray-50 dark:hover:bg-gray-700 shadow-sm hover:shadow-md transform hover:-translate-y-1 transition-all duration-300 text-center flex items-center justify-center gap-2 relative overflow-hidden group">
+                            <span class="relative z-10" data-i18n-key="hero_cta_more">تعرف علينا أكثر</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:w-1/2 relative animate-float" data-aos="fade-right" data-aos-delay="200">
+                    <div class="relative rounded-2xl overflow-hidden shadow-2xl border border-gray-100 dark:border-gray-700 group">
+                        <div class="absolute inset-0 bg-gradient-to-t from-primary-900/80 to-transparent z-10"></div>
+                        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                            alt="طلاب يعملون في الحاضنة" class="w-full h-[400px] lg:h-[500px] object-cover transform group-hover:scale-105 transition-transform duration-700">
+                        <div class="absolute bottom-6 right-6 z-20 text-white transform group-hover:translate-y-[-10px] transition-transform duration-500">
+                            <p class="font-bold text-xl" data-i18n-key="hero_img_caption">بيئة عمل ملهمة</p>
+                            <p class="text-sm opacity-90 text-secondary font-bold" data-i18n-key="hero_img_sub">تجمع بين المعرفة الأكاديمية
+                                والتطبيق العملي</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Director Message Section -->
+    <section id="director-message" class="py-20 bg-gray-50 dark:bg-gray-800 relative overflow-hidden transition-colors duration-300">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white dark:bg-gray-900 rounded-3xl p-8 md:p-12 shadow-lg border-t-4 border-secondary relative overflow-hidden flex flex-col md:flex-row items-center gap-10 hover:shadow-2xl transition-shadow duration-500"
+                data-aos="fade-up">
+                <!-- Decorative Quotes -->
+                <i class="fa-solid fa-quote-right absolute top-8 right-8 text-6xl text-primary-50 dark:text-gray-800 transform rotate-12"></i>
+
+                <div class="md:w-1/3 flex justify-center relative z-10">
+                    <div
+                        class="w-48 h-48 md:w-64 md:h-64 rounded-full border-4 border-secondary overflow-hidden relative group shadow-xl">
+                        <img src="https://k.top4top.io/p_3776fzi2c1.png" alt="Prof. Sara Bin Toumi"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                </div>
+
+                <div class="md:w-2/3 relative z-10">
+                    <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-2" data-i18n-key="director_title">كلمة مديرة الحاضنة
+                    </h2>
+                    <div class="w-16 h-1 bg-secondary rounded-full mb-6"></div>
+                    <p class="text-xl text-gray-700 dark:text-gray-300 leading-relaxed font-medium italic mb-6"
+                        data-i18n-key="director_msg">
+                        "إن حاضنة أعمال جامعة المسيلة ليست مجرد فضاء للمرافقة، بل هي جسرٌ يربط بين الفكر الأكاديمي
+                        والواقع الاقتصادي. نحن هنا لنؤمن بطموحاتكم، ونحول أفكاركم المبتكرة إلى مؤسسات ناشئة تقود قاطرة
+                        التنمية الوطنية. رؤيتنا هي الريادة، وهدفنا هو صناعة جيل من رواد الأعمال المبدعين."
+                    </p>
+                    <div class="transform translate-y-2 group-hover:translate-y-0 transition-transform duration-500">
+                        <h4 class="text-xl font-bold text-primary-900 dark:text-primary-100" data-i18n-key="director_name">أ.د سارة بن تومي
+                        </h4>
+                        <p class="text-secondary font-bold" data-i18n-key="director_role">مديرة حاضنة الأعمال - جامعة
+                            المسيلة</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white dark:bg-gray-900 transition-colors duration-300">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-4" data-i18n-key="about_title">نبذة عن الحاضنة</h2>
+                <div class="w-20 h-1 bg-primary-600 mx-auto rounded-full mb-6"></div>
+                <p class="text-gray-600 dark:text-gray-300 text-lg" data-i18n-key="about_subtitle">تعتبر حاضنة أعمال جامعة المسيلة نقطة
+                    التقاء بين البحث العلمي والمحيط
+                    الاقتصادي، وتهدف إلى دعم الابتكار وريادة الأعمال لدى الطلبة والخريجين.</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+                <!-- Stat Card 1 -->
+                <div class="bg-gray-50 dark:bg-gray-800 p-4 rounded-2xl shadow-sm hover:shadow-lg transform hover:-translate-y-2 hover:border-primary-300 dark:hover:border-primary-600 transition-all duration-300 border border-gray-100 dark:border-gray-700 group text-center"
+                    data-aos="fade-up" data-aos-delay="100">
+                    <div
+                        class="w-12 h-12 bg-primary-100 dark:bg-gray-700 text-primary-600 dark:text-secondary group-hover:bg-primary-600 group-hover:text-white dark:group-hover:bg-primary-600 dark:group-hover:text-white rounded-full flex items-center justify-center text-xl mb-3 mx-auto transition-colors duration-300">
+                        <i class="fa-solid fa-user-graduate group-hover:scale-110 transition-transform"></i>
+                    </div>
+                    <div class="flex items-center justify-center gap-1 mb-1">
+                        <span class="text-secondary text-2xl font-extrabold">+</span>
+                        <h3 class="text-3xl font-extrabold text-gray-900 dark:text-white text-center counter-value" data-target="1518">0
+                        </h3>
+                    </div>
+                    <p class="text-gray-500 dark:text-gray-400 text-center font-bold text-xs" data-i18n-key="stat1_label">طالب محتضن</p>
+                </div>
+
+                <!-- Stat Card 2 -->
+                <div class="bg-gray-50 dark:bg-gray-800 p-4 rounded-2xl shadow-sm hover:shadow-lg transform hover:-translate-y-2 hover:border-primary-300 dark:hover:border-primary-600 transition-all duration-300 border border-gray-100 dark:border-gray-700 group text-center"
+                    data-aos="fade-up" data-aos-delay="200">
+                    <div
+                        class="w-12 h-12 bg-primary-100 dark:bg-gray-700 text-primary-600 dark:text-secondary group-hover:bg-primary-600 group-hover:text-white dark:group-hover:bg-primary-600 dark:group-hover:text-white rounded-full flex items-center justify-center text-xl mb-3 mx-auto transition-colors duration-300">
+                        <i class="fa-solid fa-lightbulb group-hover:scale-110 transition-transform"></i>
+                    </div>
+                    <div class="flex items-center justify-center gap-1 mb-1">
+                        <span class="text-secondary text-2xl font-extrabold">+</span>
+                        <h3 class="text-3xl font-extrabold text-gray-900 dark:text-white text-center counter-value" data-target="975">0
+                        </h3>
+                    </div>
+                    <p class="text-gray-500 dark:text-gray-400 text-center font-bold text-xs" data-i18n-key="stat2_label">مشروع محتضن</p>
+                </div>
+
+                <!-- Stat Card 3 -->
+                <div class="bg-gray-50 dark:bg-gray-800 p-4 rounded-2xl shadow-sm hover:shadow-lg transform hover:-translate-y-2 hover:border-primary-300 dark:hover:border-primary-600 transition-all duration-300 border border-gray-100 dark:border-gray-700 group text-center"
+                    data-aos="fade-up" data-aos-delay="300">
+                    <div
+                        class="w-12 h-12 bg-primary-100 dark:bg-gray-700 text-primary-600 dark:text-secondary group-hover:bg-primary-600 group-hover:text-white dark:group-hover:bg-primary-600 dark:group-hover:text-white rounded-full flex items-center justify-center text-xl mb-3 mx-auto transition-colors duration-300">
+                        <i class="fa-solid fa-file-contract group-hover:scale-110 transition-transform"></i>
+                    </div>
+                    <div class="flex items-center justify-center gap-1 mb-1">
+                        <span class="text-secondary text-2xl font-extrabold">+</span>
+                        <h3 class="text-3xl font-extrabold text-gray-900 dark:text-white text-center counter-value" data-target="645">0
+                        </h3>
+                    </div>
+                    <p class="text-gray-500 dark:text-gray-400 text-center font-bold text-xs" data-i18n-key="stat3_label">مشروع ضمن 1275
+                    </p>
+                </div>
+
+                <!-- Stat Card 4 -->
+                <div class="bg-gray-50 dark:bg-gray-800 p-4 rounded-2xl shadow-sm hover:shadow-lg transform hover:-translate-y-2 hover:border-primary-300 dark:hover:border-primary-600 transition-all duration-300 border border-gray-100 dark:border-gray-700 group text-center"
+                    data-aos="fade-up" data-aos-delay="400">
+                    <div
+                        class="w-12 h-12 bg-primary-100 dark:bg-gray-700 text-primary-600 dark:text-secondary group-hover:bg-primary-600 group-hover:text-white dark:group-hover:bg-primary-600 dark:group-hover:text-white rounded-full flex items-center justify-center text-xl mb-3 mx-auto transition-colors duration-300">
+                        <i class="fa-solid fa-rocket group-hover:scale-110 transition-transform"></i>
+                    </div>
+                    <div class="flex items-center justify-center gap-1 mb-1">
+                        <span class="text-secondary text-2xl font-extrabold">+</span>
+                        <h3 class="text-3xl font-extrabold text-gray-900 dark:text-white text-center counter-value" data-target="15">0
+                        </h3>
+                    </div>
+                    <p class="text-gray-500 dark:text-gray-400 text-center font-bold text-xs" data-i18n-key="stat4_label">مؤسسة ناشئة
+                        موسومة</p>
+                </div>
+
+                <!-- Stat Card 5 -->
+                <div class="bg-gray-50 dark:bg-gray-800 p-4 rounded-2xl shadow-sm hover:shadow-lg transform hover:-translate-y-2 hover:border-primary-300 dark:hover:border-primary-600 transition-all duration-300 border border-gray-100 dark:border-gray-700 group text-center"
+                    data-aos="fade-up" data-aos-delay="500">
+                    <div
+                        class="w-12 h-12 bg-primary-100 dark:bg-gray-700 text-primary-600 dark:text-secondary group-hover:bg-primary-600 group-hover:text-white dark:group-hover:bg-primary-600 dark:group-hover:text-white rounded-full flex items-center justify-center text-xl mb-3 mx-auto transition-colors duration-300">
+                        <i class="fa-solid fa-award group-hover:scale-110 transition-transform"></i>
+                    </div>
+                    <div class="flex items-center justify-center gap-1 mb-1">
+                        <span class="text-secondary text-2xl font-extrabold">+</span>
+                        <h3 class="text-3xl font-extrabold text-gray-900 dark:text-white text-center counter-value" data-target="73">0
+                        </h3>
+                    </div>
+                    <p class="text-gray-500 dark:text-gray-400 text-center font-bold text-xs" data-i18n-key="stat5_label">مشروع مبتكر موسوم
+                    </p>
+                </div>
+
+                <!-- Stat Card 6 -->
+                <div class="bg-gray-50 dark:bg-gray-800 p-4 rounded-2xl shadow-sm hover:shadow-lg transform hover:-translate-y-2 hover:border-primary-300 dark:hover:border-primary-600 transition-all duration-300 border border-gray-100 dark:border-gray-700 group text-center"
+                    data-aos="fade-up" data-aos-delay="600">
+                    <div
+                        class="w-12 h-12 bg-primary-100 dark:bg-gray-700 text-primary-600 dark:text-secondary group-hover:bg-primary-600 group-hover:text-white dark:group-hover:bg-primary-600 dark:group-hover:text-white rounded-full flex items-center justify-center text-xl mb-3 mx-auto transition-colors duration-300">
+                        <i class="fa-solid fa-certificate group-hover:scale-110 transition-transform"></i>
+                    </div>
+                    <div class="flex items-center justify-center gap-1 mb-1">
+                        <span class="text-secondary text-2xl font-extrabold">+</span>
+                        <h3 class="text-3xl font-extrabold text-gray-900 dark:text-white text-center counter-value" data-target="14">0
+                        </h3>
+                    </div>
+                    <p class="text-gray-500 dark:text-gray-400 text-center font-bold text-xs" data-i18n-key="stat6_label">براءة اختراع
+                        مسجلة</p>
+                </div>
+            </div>
+
+            <div class="mt-16 bg-gray-50 dark:bg-gray-800 rounded-3xl p-8 lg:p-12 shadow-sm hover:shadow-lg transition-shadow duration-300 border border-gray-100 dark:border-gray-700 flex flex-col lg:flex-row gap-10 items-center group"
+                data-aos="fade-up">
+                <div class="lg:w-2/3">
+                    <h3 class="text-2xl font-bold text-gray-900 dark:text-white mb-4" data-i18n-key="history_title">تاريخ التأسيس
+                        والمهام</h3>
+                    <p class="text-gray-600 dark:text-gray-300 leading-relaxed mb-4 text-justify" data-i18n-key="history_p1">
+                        يعود تاريخ إنشاء الحاضنة إلى المرسوم التنفيذي رقم 12-293، وتم تخصيص فضاءاتها بجامعة المسيلة في
+                        ماي 2019. تهدف الحاضنة إلى استقبال ومساندة المشاريع الابتكارية، مساعدة أصحاب المشاريع في تحقيق
+                        أفكارهم، وتقديم الدعم في مجالات التكوين والاستشارة والتمويل إلى غاية إنشاء المؤسسة.
+                    </p>
+                    <p class="text-gray-600 dark:text-gray-300 leading-relaxed text-justify" data-i18n-key="history_p2">
+                        تتكون الحاضنة من فرع هندسة إدارة الأعمال (لمرافقة المشاريع) وفرع صيانة التجهيزات العلمية، وتوفر
+                        بيئة متكاملة تضم فضاء عمل مشترك، ومخبر التصنيع (Fablab)، إضافة إلى مخبر البيولوجيا.
+                    </p>
+                </div>
+                <div class="lg:w-1/3 overflow-hidden rounded-xl">
+                    <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="مكتب الحاضنة" class="shadow-md border border-gray-200 dark:border-gray-600 h-64 w-full object-cover transform group-hover:scale-105 transition-transform duration-700">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50 dark:bg-gray-800 transition-colors duration-300">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-4" data-i18n-key="services_title">خدماتنا</h2>
+                <div class="w-20 h-1 bg-primary-600 mx-auto rounded-full mb-6"></div>
+                <p class="text-gray-600 dark:text-gray-300 text-lg" data-i18n-key="services_subtitle">نقدم باقة متكاملة من الخدمات لدعم
+                    المبتكرين في كل خطوة من رحلتهم
+                    الريادية.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="group p-8 rounded-2xl bg-white dark:bg-gray-900 shadow-sm hover:shadow-xl hover:-translate-y-2 hover:border-primary-300 dark:hover:border-primary-700 transition-all duration-300 border border-gray-100 dark:border-gray-700 relative overflow-hidden"
+                    data-aos="fade-up" data-aos-delay="100">
+                    <div class="absolute -right-10 -top-10 w-32 h-32 bg-primary-50 dark:bg-gray-800 rounded-full group-hover:scale-[2.5] transition-transform duration-500 z-0"></div>
+                    <div class="relative z-10">
+                        <div
+                            class="w-16 h-16 bg-primary-100 dark:bg-gray-800 rounded-xl flex items-center justify-center text-primary-600 dark:text-secondary text-3xl mb-6 group-hover:bg-primary-600 group-hover:text-white transition-colors duration-300 shadow-sm">
+                            <i class="fa-regular fa-lightbulb group-hover:animate-pulse"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3" data-i18n-key="service1_title">توجيه الأفكار
+                            الابتكارية</h3>
+                        <p class="text-gray-600 dark:text-gray-400 leading-relaxed" data-i18n-key="service1_desc">استقبال وتوجيه الطلبة
+                            والخريجين حاملي الأفكار والمشاريع
+                            الابتكارية وتقييم قابليتها للتطبيق.</p>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="group p-8 rounded-2xl bg-white dark:bg-gray-900 shadow-sm hover:shadow-xl hover:-translate-y-2 hover:border-primary-300 dark:hover:border-primary-700 transition-all duration-300 border border-gray-100 dark:border-gray-700 relative overflow-hidden"
+                    data-aos="fade-up" data-aos-delay="200">
+                    <div class="absolute -right-10 -top-10 w-32 h-32 bg-primary-50 dark:bg-gray-800 rounded-full group-hover:scale-[2.5] transition-transform duration-500 z-0"></div>
+                    <div class="relative z-10">
+                        <div
+                            class="w-16 h-16 bg-primary-100 dark:bg-gray-800 rounded-xl flex items-center justify-center text-primary-600 dark:text-secondary text-3xl mb-6 group-hover:bg-primary-600 group-hover:text-white transition-colors duration-300 shadow-sm">
+                            <i class="fa-solid fa-route group-hover:animate-pulse"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3" data-i18n-key="service2_title">المرافقة في التطوير
+                        </h3>
+                        <p class="text-gray-600 dark:text-gray-400 leading-relaxed" data-i18n-key="service2_desc">مرافقة حاملي المشاريع في
+                            مختلف مراحل تطوير المشاريع الناشئة
+                            من الفكرة إلى تجسيد المؤسسة.</p>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="group p-8 rounded-2xl bg-white dark:bg-gray-900 shadow-sm hover:shadow-xl hover:-translate-y-2 hover:border-primary-300 dark:hover:border-primary-700 transition-all duration-300 border border-gray-100 dark:border-gray-700 relative overflow-hidden"
+                    data-aos="fade-up" data-aos-delay="300">
+                    <div class="absolute -right-10 -top-10 w-32 h-32 bg-primary-50 dark:bg-gray-800 rounded-full group-hover:scale-[2.5] transition-transform duration-500 z-0"></div>
+                    <div class="relative z-10">
+                        <div
+                            class="w-16 h-16 bg-primary-100 dark:bg-gray-800 rounded-xl flex items-center justify-center text-primary-600 dark:text-secondary text-3xl mb-6 group-hover:bg-primary-600 group-hover:text-white transition-colors duration-300 shadow-sm">
+                            <i class="fa-solid fa-chalkboard-user group-hover:animate-pulse"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3" data-i18n-key="service3_title">التكوين المتخصص</h3>
+                        <p class="text-gray-600 dark:text-gray-400 leading-relaxed" data-i18n-key="service3_desc">توفير برامج التكوين في مجالات
+                            ريادة الأعمال، الابتكار،
+                            وإدارة المشاريع.</p>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="group p-8 rounded-2xl bg-white dark:bg-gray-900 shadow-sm hover:shadow-xl hover:-translate-y-2 hover:border-primary-300 dark:hover:border-primary-700 transition-all duration-300 border border-gray-100 dark:border-gray-700 relative overflow-hidden"
+                    data-aos="fade-up" data-aos-delay="400">
+                    <div class="absolute -right-10 -top-10 w-32 h-32 bg-primary-50 dark:bg-gray-800 rounded-full group-hover:scale-[2.5] transition-transform duration-500 z-0"></div>
+                    <div class="relative z-10">
+                        <div
+                            class="w-16 h-16 bg-primary-100 dark:bg-gray-800 rounded-xl flex items-center justify-center text-primary-600 dark:text-secondary text-3xl mb-6 group-hover:bg-primary-600 group-hover:text-white transition-colors duration-300 shadow-sm">
+                            <i class="fa-solid fa-handshake-angle group-hover:animate-pulse"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3" data-i18n-key="service4_title">الاستشارة والإرشاد
+                        </h3>
+                        <p class="text-gray-600 dark:text-gray-400 leading-relaxed" data-i18n-key="service4_desc">تقديم الإرشاد والاستشارة
+                            التقنية، الإدارية، والقانونية
+                            لبناء أساس متين للشركات.</p>
+                    </div>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="group p-8 rounded-2xl bg-white dark:bg-gray-900 shadow-sm hover:shadow-xl hover:-translate-y-2 hover:border-primary-300 dark:hover:border-primary-700 transition-all duration-300 border border-gray-100 dark:border-gray-700 relative overflow-hidden"
+                    data-aos="fade-up" data-aos-delay="500">
+                    <div class="absolute -right-10 -top-10 w-32 h-32 bg-primary-50 dark:bg-gray-800 rounded-full group-hover:scale-[2.5] transition-transform duration-500 z-0"></div>
+                    <div class="relative z-10">
+                        <div
+                            class="w-16 h-16 bg-primary-100 dark:bg-gray-800 rounded-xl flex items-center justify-center text-primary-600 dark:text-secondary text-3xl mb-6 group-hover:bg-primary-600 group-hover:text-white transition-colors duration-300 shadow-sm">
+                            <i class="fa-solid fa-microchip group-hover:animate-pulse"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3" data-i18n-key="service5_title">النماذج الأولية</h3>
+                        <p class="text-gray-600 dark:text-gray-400 leading-relaxed" data-i18n-key="service5_desc">دعم إعداد وتطوير النماذج
+                            الأولية بالتنسيق مع المخابر
+                            وفضاءات التصنيع المتاحة.</p>
+                    </div>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="group p-8 rounded-2xl bg-white dark:bg-gray-900 shadow-sm hover:shadow-xl hover:-translate-y-2 hover:border-primary-300 dark:hover:border-primary-700 transition-all duration-300 border border-gray-100 dark:border-gray-700 relative overflow-hidden"
+                    data-aos="fade-up" data-aos-delay="600">
+                    <div class="absolute -right-10 -top-10 w-32 h-32 bg-primary-50 dark:bg-gray-800 rounded-full group-hover:scale-[2.5] transition-transform duration-500 z-0"></div>
+                    <div class="relative z-10">
+                        <div
+                            class="w-16 h-16 bg-primary-100 dark:bg-gray-800 rounded-xl flex items-center justify-center text-primary-600 dark:text-secondary text-3xl mb-6 group-hover:bg-primary-600 group-hover:text-white transition-colors duration-300 shadow-sm">
+                            <i class="fa-solid fa-link group-hover:animate-pulse"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3" data-i18n-key="service6_title">الربط مع المستثمرين
+                        </h3>
+                        <p class="text-gray-600 dark:text-gray-400 leading-relaxed" data-i18n-key="service6_desc">ربط المشاريع الناشئة بالمحيط
+                            الاقتصادي، المؤسساتي،
+                            والمستثمرين لضمان النمو.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workspace Section -->
+    <section id="workspace" class="py-20 bg-white dark:bg-gray-900 transition-colors duration-300">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16" data-aos="fade-up">
+                <div class="max-w-2xl">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-4" data-i18n-key="workspace_title">فضاءات العمل
+                        والمخابر</h2>
+                    <div class="w-20 h-1 bg-primary-600 rounded-full mb-6"></div>
+                    <p class="text-gray-600 dark:text-gray-300 text-lg leading-relaxed" data-i18n-key="workspace_subtitle">توفر الحاضنة
+                        بيئة عمل متكاملة مجهزة بأحدث التقنيات
+                        لتمكين المبتكرين من تجسيد أفكارهم على أرض الواقع.</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Facility 1: Co-working Space -->
+                <div class="bg-gray-50 dark:bg-gray-800 rounded-2xl overflow-hidden group border border-gray-100 dark:border-gray-700 hover:shadow-xl hover:-translate-y-2 transition-all duration-300"
+                    data-aos="fade-up" data-aos-delay="100">
+                    <div class="h-48 overflow-hidden relative">
+                        <div class="absolute inset-0 bg-primary-900/10 group-hover:bg-transparent transition-colors duration-300 z-10 pointer-events-none"></div>
+                        <img src="coworking.png"
+                            alt="فضاء العمل المشترك"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="p-6 relative">
+                        <div
+                            class="absolute -top-8 right-6 w-12 h-12 bg-white dark:bg-gray-700 text-primary-600 dark:text-secondary rounded-lg flex items-center justify-center text-xl shadow-md group-hover:bg-primary-600 group-hover:text-white transition-colors duration-300 z-20">
+                            <i class="fa-solid fa-building-user"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3 mt-4" data-i18n-key="lab1_title">فضاء العمل المشترك</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-4" data-i18n-key="lab1_desc">
+                            بيئة متعددة الوظائف تشمل قاعة محاضرات، قاعة تدريب، مساحات للعمل الجماعي والفردي، ومصلى لراحة
+                            رواد الأعمال.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Facility 2: IT Lab -->
+                <div class="bg-gray-50 dark:bg-gray-800 rounded-2xl overflow-hidden group border border-gray-100 dark:border-gray-700 hover:shadow-xl hover:-translate-y-2 transition-all duration-300"
+                    data-aos="fade-up" data-aos-delay="200">
+                    <div class="h-48 overflow-hidden relative">
+                        <div class="absolute inset-0 bg-primary-900/10 group-hover:bg-transparent transition-colors duration-300 z-10 pointer-events-none"></div>
+                        <img src="it_lab.png"
+                            alt="مخبر تكنولوجيا المعلومات"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="p-6 relative">
+                        <div
+                            class="absolute -top-8 right-6 w-12 h-12 bg-white dark:bg-gray-700 text-primary-600 dark:text-secondary rounded-lg flex items-center justify-center text-xl shadow-md group-hover:bg-primary-600 group-hover:text-white transition-colors duration-300 z-20">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3 mt-4" data-i18n-key="lab2_title">مخبر تكنولوجيا المعلومات</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-4" data-i18n-key="lab2_desc">
+                            يركز على الذكاء الاصطناعي، تعلم الآلة، وتطوير الحلول الذكية والبرمجيات المتقدمة للمشاريع
+                            التكنولوجية.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Facility 3: FabLab -->
+                <div class="bg-gray-50 dark:bg-gray-800 rounded-2xl overflow-hidden group border border-gray-100 dark:border-gray-700 hover:shadow-xl hover:-translate-y-2 transition-all duration-300"
+                    data-aos="fade-up" data-aos-delay="300">
+                    <div class="h-48 overflow-hidden relative">
+                        <div class="absolute inset-0 bg-primary-900/10 group-hover:bg-transparent transition-colors duration-300 z-10 pointer-events-none"></div>
+                        <img src="fablab.png"
+                            alt="مخبر التصنيع"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="p-6 relative">
+                        <div
+                            class="absolute -top-8 right-6 w-12 h-12 bg-white dark:bg-gray-700 text-primary-600 dark:text-secondary rounded-lg flex items-center justify-center text-xl shadow-md group-hover:bg-primary-600 group-hover:text-white transition-colors duration-300 z-20">
+                            <i class="fa-solid fa-print"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3 mt-4" data-i18n-key="lab3_title">مخبر التصنيع (FabLab)</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-4" data-i18n-key="lab3_desc">
+                            فضاء تقني مجهز بأحدث المعدات للنمذجة السريعة، التصنيع الثلاثي الأبعاد، واختبار المنتجات
+                            والنماذج الأولية.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Facility 4: Biology Lab -->
+                <div class="bg-gray-50 dark:bg-gray-800 rounded-2xl overflow-hidden group border border-gray-100 dark:border-gray-700 hover:shadow-xl hover:-translate-y-2 transition-all duration-300"
+                    data-aos="fade-up" data-aos-delay="400">
+                    <div class="h-48 overflow-hidden relative">
+                        <div class="absolute inset-0 bg-primary-900/10 group-hover:bg-transparent transition-colors duration-300 z-10 pointer-events-none"></div>
+                        <img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="مخبر البيولوجيا"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="p-6 relative">
+                        <div
+                            class="absolute -top-8 right-6 w-12 h-12 bg-white dark:bg-gray-700 text-primary-600 dark:text-secondary rounded-lg flex items-center justify-center text-xl shadow-md group-hover:bg-primary-600 group-hover:text-white transition-colors duration-300 z-20">
+                            <i class="fa-solid fa-flask"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3 mt-4" data-i18n-key="lab4_title">مخبر البيولوجيا</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-4" data-i18n-key="lab4_desc">
+                            دعم علمي وعملي للمشاريع المبتكرة في مجالات التكنولوجيا الحيوية، الصحة، والبيئة، مع أجهزة
+                            للتحليل والتجريب.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs & Training Section -->
+    <section id="programs" class="py-20 bg-gray-50 dark:bg-gray-800 transition-colors duration-300">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-4" data-i18n-key="programs_title">برامج وتكوينات الحاضنة
+                </h2>
+                <div class="w-20 h-1 bg-primary-600 mx-auto rounded-full mb-6"></div>
+                <p class="text-gray-600 dark:text-gray-300 text-lg" data-i18n-key="programs_subtitle">مسارات تكوينية متكاملة لدعم الأفكار
+                    الابتكارية من مرحلة الاحتضان إلى
+                    غاية تجسيد المؤسسة الناشئة.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Program 1 -->
+                <div class="group bg-white dark:bg-gray-900 p-8 rounded-3xl shadow-sm hover:shadow-xl hover:-translate-y-2 border border-gray-100 dark:border-gray-700 hover:border-primary-300 transition-all duration-300"
+                    data-aos="fade-up" data-aos-delay="100">
+                    <div
+                        class="w-14 h-14 bg-primary-50 dark:bg-gray-800 group-hover:bg-primary-600 group-hover:text-white transition-colors duration-300 rounded-2xl flex items-center justify-center text-primary-600 dark:text-secondary text-2xl mb-6 border border-gray-100 dark:border-gray-700 shadow-sm">
+                        <i class="fa-solid fa-seedling"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3" data-i18n-key="prog1_title">برنامج ما قبل الاحتضان
+                    </h3>
+                    <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-4" data-i18n-key="prog1_desc">
+                        جلسات تحسيسية وملتقيات علمية لنشر ثقافة المقاولاتية. تم تنظيم <strong>27 جلسة</strong> منذ عام
+                        2019.
+                    </p>
+                </div>
+
+                <!-- Program 2 -->
+                <div class="group bg-white dark:bg-gray-900 p-8 rounded-3xl shadow-sm hover:shadow-xl hover:-translate-y-2 border border-gray-100 dark:border-gray-700 hover:border-primary-300 transition-all duration-300"
+                    data-aos="fade-up" data-aos-delay="200">
+                    <div
+                        class="w-14 h-14 bg-primary-50 dark:bg-gray-800 group-hover:bg-primary-600 group-hover:text-white transition-colors duration-300 rounded-2xl flex items-center justify-center text-primary-600 dark:text-secondary text-2xl mb-6 border border-gray-100 dark:border-gray-700 shadow-sm">
+                        <i class="fa-solid fa-chalkboard-user"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3" data-i18n-key="prog2_title">برنامج الاحتضان
+                        والتكوين</h3>
+                    <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-4" data-i18n-key="prog2_desc">
+                        أكثر من <strong>85 ساعة تدريبية</strong> في مجالات الذكاء الاصطناعي، البيولوجيا، التسويق الرقمي،
+                        نموذج العمل (BMC)، والمالية.
+                    </p>
+                </div>
+
+                <!-- Program 3 -->
+                <div class="group bg-white dark:bg-gray-900 p-8 rounded-3xl shadow-sm hover:shadow-xl hover:-translate-y-2 border border-gray-100 dark:border-gray-700 hover:border-primary-300 transition-all duration-300"
+                    data-aos="fade-up" data-aos-delay="300">
+                    <div
+                        class="w-14 h-14 bg-primary-50 dark:bg-gray-800 group-hover:bg-primary-600 group-hover:text-white transition-colors duration-300 rounded-2xl flex items-center justify-center text-primary-600 dark:text-secondary text-2xl mb-6 border border-gray-100 dark:border-gray-700 shadow-sm">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3" data-i18n-key="prog3_title">ما بعد الاحتضان
+                        (التخرج)</h3>
+                    <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-4" data-i18n-key="prog3_desc">
+                        زيارات ميدانية، تدقيق مالي وتقني، ومرافقة إدارية لخريجي الحاضنة لضمان استمرارية مشاريعهم في
+                        السوق.
+                    </p>
+                </div>
+
+                <!-- Program 4 -->
+                <div class="group bg-white dark:bg-gray-900 p-8 rounded-3xl shadow-sm hover:shadow-xl hover:-translate-y-2 border border-gray-100 dark:border-gray-700 hover:border-primary-300 transition-all duration-300"
+                    data-aos="fade-up" data-aos-delay="400">
+                    <div
+                        class="w-14 h-14 bg-primary-50 dark:bg-gray-800 group-hover:bg-primary-600 group-hover:text-white transition-colors duration-300 rounded-2xl flex items-center justify-center text-primary-600 dark:text-secondary text-2xl mb-6 border border-gray-100 dark:border-gray-700 shadow-sm">
+                        <i class="fa-solid fa-certificate"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3" data-i18n-key="prog4_title">برنامج براءات الاختراع
+                    </h3>
+                    <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-4" data-i18n-key="prog4_desc">
+                        تنسيق مستمر مع المعهد الوطني للملكية الصناعية (INAPI) لحماية وتسجيل الأفكار الابتكارية للطلبة
+                        والأساتذة كبراءات اختراع.
+                    </p>
+                </div>
+
+                <!-- Program 5 -->
+                <div class="group bg-white dark:bg-gray-900 p-8 rounded-3xl shadow-sm hover:shadow-xl hover:-translate-y-2 border border-gray-100 dark:border-gray-700 hover:border-primary-300 transition-all duration-300"
+                    data-aos="fade-up" data-aos-delay="500">
+                    <div
+                        class="w-14 h-14 bg-primary-50 dark:bg-gray-800 group-hover:bg-primary-600 group-hover:text-white transition-colors duration-300 rounded-2xl flex items-center justify-center text-primary-600 dark:text-secondary text-2xl mb-6 border border-gray-100 dark:border-gray-700 shadow-sm">
+                        <i class="fa-solid fa-medal"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3" data-i18n-key="prog5_title">برنامج "موسوم" (Label)
+                    </h3>
+                    <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-4" data-i18n-key="prog5_desc">
+                        مرافقة المشاريع في التسجيل على منصة startup.dz للحصول على علامة مؤسسة ناشئة أو مشروع مبتكر،
+                        والاستفادة من تمويل صندوق ASF.
+                    </p>
+                </div>
+
+                <!-- Program 6: Flagship -->
+                <div class="group bg-gradient-to-br from-white to-gray-50 dark:from-gray-900 dark:to-gray-800 p-8 rounded-3xl shadow-sm hover:shadow-xl hover:-translate-y-2 border-2 border-secondary lg:col-span-1 md:col-span-2 transition-all duration-300 relative overflow-hidden"
+                    data-aos="fade-up" data-aos-delay="600">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-secondary opacity-10 rounded-bl-full group-hover:scale-[2] transition-transform duration-700 z-0"></div>
+                    <div class="relative z-10">
+                        <div
+                            class="w-14 h-14 bg-white dark:bg-gray-800 group-hover:bg-secondary group-hover:text-white transition-colors duration-300 rounded-2xl flex items-center justify-center text-secondary text-2xl mb-6 border border-secondary shadow-sm">
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <span
+                            class="inline-block px-3 py-1 bg-secondary/10 text-secondary border border-secondary/50 text-xs font-bold rounded-full mb-2">البرنامج
+                            الرائد</span>
+                        <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3" data-i18n-key="prog6_title">القرار 1275 (شهادة -
+                            مؤسسة ناشئة)</h3>
+                        <p class="text-gray-600 dark:text-gray-400 text-sm leading-relaxed mb-4" data-i18n-key="prog6_desc">
+                            تحويل مذكرات التخرج (ليسانس، ماستر، دكتوراه) إلى مؤسسات ناشئة أو براءات اختراع. <strong class="text-secondary">جامعة
+                                المسيلة رائدة وطنياً</strong> في هذه المبادرة منذ 2021.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Awards Section -->
+    <section id="awards" class="py-20 bg-white dark:bg-gray-900 relative z-10 transition-colors duration-300">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-4" data-i18n-key="awards_title">التتويجات والجوائز</h2>
+                <div class="w-20 h-1 bg-secondary mx-auto rounded-full mb-6"></div>
+                <p class="text-gray-600 dark:text-gray-300 text-lg" data-i18n-key="awards_subtitle">نفتخر بكوننا في طليعة الحاضنات الجامعية
+                    الداعمة للابتكار في الجزائر.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <!-- Award 1 -->
+                <div class="group bg-gradient-to-br from-primary-900 to-primary-800 rounded-3xl p-8 shadow-md text-center border border-primary-700 hover:shadow-2xl hover:-translate-y-2 transition-all duration-500 overflow-hidden relative"
+                    data-aos="fade-up" data-aos-delay="100">
+                    <div class="absolute inset-0 bg-primary-700 opacity-0 group-hover:opacity-10 transition-opacity duration-500 z-0"></div>
+                    <div class="relative z-10">
+                        <div
+                            class="w-20 h-20 mx-auto bg-gradient-to-br from-yellow-300 to-yellow-500 rounded-full flex items-center justify-center text-primary-900 text-3xl mb-6 border-4 border-white/20 transform group-hover:rotate-12 transition-transform duration-500 shadow-lg">
+                            <i class="fa-solid fa-trophy"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-3" data-i18n-key="award1_title">الجائزة الوطنية للتميز
+                        </h3>
+                        <p class="text-primary-100 leading-relaxed mb-4" data-i18n-key="award1_desc">
+                            تكريم من معالي وزير التعليم العالي والبحث العلمي بمناسبة يوم العلم كـ <strong
+                                class="text-secondary">المرتبة الأولى وطنياً</strong> في عدد المؤسسات الناشئة المنشأة
+                            وبراءات الاختراع المسجلة.
+                        </p>
+                        <span
+                            class="inline-block px-4 py-1 bg-white/10 text-white font-semibold rounded-full text-sm border border-white/20 backdrop-blur-sm">16
+                            أفريل 2023</span>
+                    </div>
+                </div>
+
+                <!-- Award 2 -->
+                <div class="group bg-gray-50 dark:bg-gray-800 rounded-3xl p-8 shadow-sm hover:shadow-xl hover:-translate-y-2 border border-gray-100 dark:border-gray-700 text-center transition-all duration-500 relative overflow-hidden"
+                    data-aos="fade-up" data-aos-delay="200">
+                    <div class="absolute top-0 left-0 w-32 h-32 bg-secondary opacity-5 rounded-br-full group-hover:scale-[2] transition-transform duration-700 z-0"></div>
+                    <div class="relative z-10">
+                        <div
+                            class="w-20 h-20 mx-auto bg-white dark:bg-gray-700 rounded-full flex items-center justify-center text-secondary text-4xl mb-6 border border-gray-200 dark:border-gray-600 transform group-hover:scale-110 transition-transform duration-500 shadow-sm">
+                            <i class="fa-solid fa-medal"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900 dark:text-white mb-3" data-i18n-key="award2_title">التكريم الولائي</h3>
+                        <p class="text-gray-600 dark:text-gray-300 leading-relaxed mb-4" data-i18n-key="award2_desc">
+                            تكريم خاص من السيد والي ولاية المسيلة نظير النتائج الوطنية المتميزة التي حققتها حاضنة أعمال
+                            الجامعة في دعم الابتكار وريادة الأعمال.
+                        </p>
+                        <span
+                            class="inline-block px-4 py-1 bg-primary-100 dark:bg-gray-700 text-primary-700 dark:text-secondary font-bold rounded-full text-sm border border-primary-200 dark:border-gray-600">16
+                            أفريل 2023</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="py-20 bg-gray-50 dark:bg-gray-800 relative z-10 overflow-hidden transition-colors duration-300">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-gray-900 dark:text-white mb-4" data-i18n-key="team_heading">فريق العمل والإدارة</h2>
+                <div class="w-20 h-1 bg-primary-600 mx-auto rounded-full mb-6"></div>
+                <p class="text-gray-600 dark:text-gray-300 text-lg" data-i18n-key="team_subtitle">نخبة من الأكاديميين والخبراء لقيادة
+                    وتوجيه الابتكار في الحاضنة.</p>
+            </div>
+            <!-- Tier 1: Core (2 members) -->
+            <div class="flex flex-col md:flex-row justify-center gap-8 mb-10" data-aos="fade-up" data-aos-delay="100">
+                <!-- Member 1: Dr. Soumia Fedili -->
+                <div class="bg-white dark:bg-gray-900 rounded-3xl p-6 shadow-sm hover:shadow-xl hover:-translate-y-3 transition-all duration-500 border border-gray-100 dark:border-gray-700 text-center flex flex-col group"
+                    data-i18n-key="member1">
+                    <div
+                        class="w-40 h-40 mx-auto mb-6 relative overflow-hidden rounded-full border-4 border-gray-100 dark:border-gray-700 shadow-sm group-hover:border-primary-500 transition-colors">
+                        <img src="https://d.top4top.io/p_37767e9jq1.png" alt="Dr. Soumia Fedili"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-primary-900/60 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity duration-300">
+                            <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-primary-600 hover:bg-primary-600 hover:text-white transition-colors transform hover:-translate-y-1"><i class="fa-brands fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-900 dark:text-white mb-2 group-hover:text-primary-600 transition-colors" data-i18n-key="member1_name">د. سمية فديلي</h4>
+                    <span
+                        class="inline-block px-4 py-1.5 bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 font-bold rounded-full text-sm mb-4 border border-gray-200 dark:border-gray-700 mx-auto group-hover:bg-primary-50 group-hover:text-primary-700 transition-colors"
+                        data-i18n-key="member1_role">مسؤولة برامج التكوين</span>
+                </div>
+                <!-- Member 2: Abdellatif Ghenai -->
+                <div class="bg-white dark:bg-gray-900 rounded-3xl p-6 shadow-sm hover:shadow-xl hover:-translate-y-3 transition-all duration-500 border border-gray-100 dark:border-gray-700 text-center flex flex-col group"
+                    data-i18n-key="member2">
+                    <div
+                        class="w-40 h-40 mx-auto mb-6 relative overflow-hidden rounded-full border-4 border-gray-100 dark:border-gray-700 shadow-sm group-hover:border-primary-500 transition-colors">
+                        <img src="https://d.top4top.io/p_3776hscpv1.png" alt="Abdellatif Ghenai"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-primary-900/60 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity duration-300">
+                            <a href="#" class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-primary-600 hover:bg-primary-600 hover:text-white transition-colors transform hover:-translate-y-1"><i class="fa-brands fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-900 dark:text-white mb-2 group-hover:text-primary-600 transition-colors" data-i18n-key="member2_name">أ. عبد اللطيف غناي
+                    </h4>
+                    <span
+                        class="inline-block px-4 py-1.5 bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 font-bold rounded-full text-sm mb-4 border border-gray-200 dark:border-gray-700 mx-auto group-hover:bg-primary-50 group-hover:text-primary-700 transition-colors"
+                        data-i18n-key="member2_role">مسؤول مخبر الإعلام الآلي</span>
+                </div>
+            </div>
+            <!-- Tier 2: Support (3 members) -->
+            <div class="flex flex-col md:flex-row justify-center gap-6" data-aos="fade-up" data-aos-delay="200">
+                <!-- Member 3: Amine Guendouz -->
+                <div class="bg-white dark:bg-gray-900 rounded-3xl p-5 shadow-sm hover:shadow-lg hover:-translate-y-2 transition-all duration-500 border border-gray-100 dark:border-gray-700 text-center group"
+                    data-i18n-key="member3">
+                    <div
+                        class="w-32 h-32 mx-auto mb-5 relative overflow-hidden rounded-full border-4 border-gray-100 dark:border-gray-700 shadow-sm group-hover:border-primary-500 transition-colors">
+                        <img src="https://g.top4top.io/p_3776mthj21.png" alt="Amine Guendouz"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-primary-900/60 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity duration-300">
+                            <a href="#" class="w-8 h-8 bg-white rounded-full flex items-center justify-center text-primary-600 hover:bg-primary-600 hover:text-white transition-colors transform hover:-translate-y-1"><i class="fa-brands fa-linkedin-in text-sm"></i></a>
+                        </div>
+                    </div>
+                    <h4 class="text-lg font-bold text-gray-900 dark:text-white mb-2 group-hover:text-primary-600 transition-colors" data-i18n-key="member3_name">أ. أمين قندوز</h4>
+                    <span
+                        class="inline-block px-3 py-1 bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 font-bold rounded-full text-xs border border-gray-200 dark:border-gray-700 mx-auto group-hover:bg-primary-50 group-hover:text-primary-700 transition-colors"
+                        data-i18n-key="member3_role">مسؤول فضاء العمل</span>
+                </div>
+                <!-- Member 4: Salma Baali -->
+                <div class="bg-white dark:bg-gray-900 rounded-3xl p-5 shadow-sm hover:shadow-lg hover:-translate-y-2 transition-all duration-500 border border-gray-100 dark:border-gray-700 text-center group"
+                    data-i18n-key="member4">
+                    <div
+                        class="w-32 h-32 mx-auto mb-5 relative overflow-hidden rounded-full border-4 border-gray-100 dark:border-gray-700 shadow-sm group-hover:border-primary-500 transition-colors">
+                        <img src="https://b.top4top.io/p_3776sveq41.png" alt="Salma Baali"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-primary-900/60 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity duration-300">
+                            <a href="#" class="w-8 h-8 bg-white rounded-full flex items-center justify-center text-primary-600 hover:bg-primary-600 hover:text-white transition-colors transform hover:-translate-y-1"><i class="fa-brands fa-linkedin-in text-sm"></i></a>
+                        </div>
+                    </div>
+                    <h4 class="text-lg font-bold text-gray-900 dark:text-white mb-2 group-hover:text-primary-600 transition-colors" data-i18n-key="member4_name">أ. سلمى بعلي</h4>
+                    <span
+                        class="inline-block px-3 py-1 bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 font-bold rounded-full text-xs border border-gray-200 dark:border-gray-700 mx-auto group-hover:bg-primary-50 group-hover:text-primary-700 transition-colors"
+                        data-i18n-key="member4_role">مسؤولة مخبر التصنيع</span>
+                </div>
+                <!-- Member 5: Faiza Boussekra -->
+                <div class="bg-white dark:bg-gray-900 rounded-3xl p-5 shadow-sm hover:shadow-lg hover:-translate-y-2 transition-all duration-500 border border-gray-100 dark:border-gray-700 text-center group"
+                    data-i18n-key="member5">
+                    <div
+                        class="w-32 h-32 mx-auto mb-5 relative overflow-hidden rounded-full border-4 border-gray-100 dark:border-gray-700 shadow-sm group-hover:border-primary-500 transition-colors">
+                        <img src="https://k.top4top.io/p_3776nvtvd1.png" alt="Faiza Boussekra"
+                            class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-primary-900/60 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity duration-300">
+                            <a href="#" class="w-8 h-8 bg-white rounded-full flex items-center justify-center text-primary-600 hover:bg-primary-600 hover:text-white transition-colors transform hover:-translate-y-1"><i class="fa-brands fa-linkedin-in text-sm"></i></a>
+                        </div>
+                    </div>
+                    <h4 class="text-lg font-bold text-gray-900 dark:text-white mb-2 group-hover:text-primary-600 transition-colors" data-i18n-key="member5_name">أ. فايزة بوسكرة</h4>
+                    <span
+                        class="inline-block px-3 py-1 bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 font-bold rounded-full text-xs border border-gray-200 dark:border-gray-700 mx-auto group-hover:bg-primary-50 group-hover:text-primary-700 transition-colors"
+                        data-i18n-key="member5_role">مسؤولة قسم البيولوجيا</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white dark:bg-gray-900 relative transition-colors duration-300">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 relative z-20">
+            <div
+                class="flex flex-col lg:flex-row gap-0 bg-white dark:bg-gray-800 rounded-3xl overflow-hidden shadow-lg border border-gray-100 dark:border-gray-700 hover:shadow-xl transition-shadow duration-500">
+
+                <!-- Contact Info -->
+                <div class="lg:w-2/5 bg-gradient-to-b from-primary-600 to-primary-800 p-10 text-white relative">
+                    <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10"></div>
+                    <div class="relative z-10">
+                        <h3 class="text-3xl font-bold mb-2" data-i18n-key="contact_title">تواصل معنا</h3>
+                        <p class="text-primary-100 mb-10" data-i18n-key="contact_subtitle">نحن هنا للإجابة على
+                            استفساراتك ومرافقتك في رحلتك نحو النجاح.
+                        </p>
+
+                        <div class="space-y-6">
+                            <div class="flex items-start gap-4 group">
+                                <div
+                                    class="w-12 h-12 rounded-full bg-primary-500 flex items-center justify-center flex-shrink-0 group-hover:bg-white group-hover:text-primary-600 transition-colors duration-300 shadow-md">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-lg mb-1" data-i18n-key="address_label">العنوان</h4>
+                                    <p class="text-primary-100 leading-relaxed text-sm" data-i18n-key="address_val">
+                                        جامعة محمد بوضياف
+                                        بالمسيلة<br>القطب الجامعي، طريق برج بوعريريج، المسيلة 28000</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4 group">
+                                <div
+                                    class="w-12 h-12 rounded-full bg-primary-500 flex items-center justify-center flex-shrink-0 group-hover:bg-white group-hover:text-primary-600 transition-colors duration-300 shadow-md">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-lg mb-1" data-i18n-key="email_label">البريد الإلكتروني
+                                    </h4>
+                                    <a href="mailto:incubator@univ-msila.dz"
+                                        class="text-primary-100 hover:text-white transition-colors text-sm font-medium"
+                                        dir="ltr">incubator@univ-msila.dz</a>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4 group">
+                                <div
+                                    class="w-12 h-12 rounded-full bg-secondary/90 text-primary-900 flex items-center justify-center flex-shrink-0 group-hover:bg-white group-hover:text-secondary transition-colors duration-300 shadow-md">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-lg mb-1" data-i18n-key="phone_label">رقم الهاتف</h4>
+                                    <p class="text-primary-100 text-sm font-medium" dir="ltr">+213 35 13 38 49</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Social Media -->
+                        <div class="mt-12">
+                            <h4 class="font-bold text-lg mb-4" data-i18n-key="social_follow">تابعنا على</h4>
+                            <div class="flex gap-3">
+                                <a href="#"
+                                    class="w-10 h-10 rounded-full bg-primary-500 flex items-center justify-center hover:bg-white hover:text-primary-600 transform hover:-translate-y-1 transition-all shadow-md">
+                                    <i class="fa-brands fa-facebook-f"></i>
+                                </a>
+                                <a href="#"
+                                    class="w-10 h-10 rounded-full bg-primary-500 flex items-center justify-center hover:bg-white hover:text-primary-600 transform hover:-translate-y-1 transition-all shadow-md">
+                                    <i class="fa-brands fa-youtube"></i>
+                                </a>
+                                <a href="#"
+                                    class="w-10 h-10 rounded-full bg-primary-500 flex items-center justify-center hover:bg-white hover:text-primary-600 transform hover:-translate-y-1 transition-all shadow-md">
+                                    <i class="fa-solid fa-globe"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="lg:w-3/5 p-10">
+                    <h3 class="text-2xl font-bold text-gray-900 dark:text-white mb-6" data-i18n-key="form_title">أرسل رسالة</h3>
+                    <form id="contact-form" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="name" class="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-2"
+                                    data-i18n-key="form_name">الاسم الكامل
+                                    *</label>
+                                <input type="text" id="name" name="name" required
+                                    class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 text-gray-900 dark:text-white focus:ring-2 focus:ring-primary-600 focus:border-primary-600 outline-none transition-all hover:bg-white dark:hover:bg-gray-600 shadow-sm"
+                                    placeholder="أدخل اسمك الكامل" data-i18n-placeholder="form_name_placeholder">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-2"
+                                    data-i18n-key="form_email">البريد
+                                    الإلكتروني *</label>
+                                <input type="email" id="email" name="email" required
+                                    class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 text-gray-900 dark:text-white focus:ring-2 focus:ring-primary-600 focus:border-primary-600 outline-none transition-all hover:bg-white dark:hover:bg-gray-600 shadow-sm"
+                                    placeholder="example@email.com" dir="ltr" text-align="right">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="subject" class="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-2"
+                                data-i18n-key="form_subject">الموضوع</label>
+                            <input type="text" id="subject" name="subject"
+                                class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 text-gray-900 dark:text-white focus:ring-2 focus:ring-primary-600 focus:border-primary-600 outline-none transition-all hover:bg-white dark:hover:bg-gray-600 shadow-sm"
+                                placeholder="موضوع الرسالة" data-i18n-placeholder="form_subject_placeholder">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-semibold text-gray-700 dark:text-gray-300 mb-2"
+                                data-i18n-key="form_message">نص الرسالة
+                                *</label>
+                            <textarea id="message" name="message" rows="4" required
+                                class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 text-gray-900 dark:text-white focus:ring-2 focus:ring-primary-600 focus:border-primary-600 outline-none transition-all hover:bg-white dark:hover:bg-gray-600 shadow-sm resize-none"
+                                placeholder="اكتب رسالتك هنا..."
+                                data-i18n-placeholder="form_message_placeholder"></textarea>
+                        </div>
+
+                        <div id="form-alert" class="hidden rounded-lg p-4 text-sm font-semibold"></div>
+
+                        <button type="submit"
+                            class="w-full md:w-auto px-8 py-3 bg-primary-600 text-white font-bold rounded-lg hover:bg-primary-700 transform hover:-translate-y-1 hover:shadow-lg transition-all flex items-center justify-center gap-2 group"
+                            data-i18n-key="form_submit">
+                            إرسال الرسالة
+                            <i class="fa-solid fa-paper-plane text-sm group-hover:-translate-x-1 transition-transform"></i>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-b from-gray-900 to-gray-950 pt-16 pb-8 border-t border-gray-800">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <!-- Brand / Column 1 -->
+                <div class="col-span-1 lg:col-span-1">
+                    <div class="flex items-center gap-3 mb-6">
+                        <img src="https://h.top4top.io/p_3776lgyu61.jpg" alt="شعار حاضنة الأعمال"
+                            class="h-16 w-auto object-contain brightness-0 invert opacity-90 transform hover:scale-105 transition-transform">
+                        <div>
+                            <h2 class="text-xl font-bold text-white" data-i18n-key="logo_title">حاضنة الأعمال</h2>
+                            <p class="text-xs text-secondary font-bold" data-i18n-key="logo_subtitle">جامعة المسيلة</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6" data-i18n-key="footer_desc">
+                        بيئة متكاملة تهدف إلى دعم الابتكار وريادة الأعمال وتطوير الأفكار إلى مشاريع ناجحة، تجمع بين
+                        المعرفة الأكاديمية والتطبيق العملي.
+                    </p>
+                    <ul class="space-y-3">
+                        <li class="flex items-start gap-3 text-sm text-gray-400 hover:text-white transition-colors">
+                            <i class="fa-solid fa-location-dot mt-1 text-secondary"></i>
+                            <span data-i18n-key="address_val">جامعة محمد بوضياف بالمسيلة<br>القطب الجامعي، طريق برج
+                                بوعريريج، المسيلة 28000</span>
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-gray-400">
+                            <i class="fa-solid fa-envelope text-secondary"></i>
+                            <a href="mailto:incubator@univ-msila.dz" class="hover:text-white transition-colors"
+                                dir="ltr">incubator@univ-msila.dz</a>
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-gray-400">
+                            <i class="fa-solid fa-phone text-secondary"></i>
+                            <span dir="ltr" class="hover:text-white transition-colors">+213 35 13 38 49</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Column 2 (University Structures) -->
+                <div>
+                    <h3 class="text-white font-bold text-lg mb-6 relative inline-block">هياكل الجامعة
+                        <span class="absolute -bottom-2 right-0 w-1/2 h-0.5 bg-secondary"></span>
+                    </h3>
+                    <ul class="space-y-3 mt-4">
+                        <li><a href="https://www.univ-msila.dz/site/" target="_blank"
+                                class="text-gray-400 hover:text-white hover:-translate-x-2 transition-all text-sm flex items-center gap-2"><i
+                                    class="fa-solid fa-angle-left text-xs text-secondary"></i> <span
+                                    data-i18n-key="footer_univ_link1">موقع الجامعة المركزي</span></a>
+                        </li>
+                        <li><a href="https://num.univ-msila.dz" target="_blank"
+                                class="text-gray-400 hover:text-white hover:-translate-x-2 transition-all text-sm flex items-center gap-2"><i
+                                    class="fa-solid fa-angle-left text-xs text-secondary"></i> <span
+                                    data-i18n-key="footer_univ_link2">الفضاء الرقمي للعمل
+                                    (ENT)</span></a></li>
+                        <li><a href="http://mail.univ-msila.dz/" target="_blank"
+                                class="text-gray-400 hover:text-white hover:-translate-x-2 transition-all text-sm flex items-center gap-2"><i
+                                    class="fa-solid fa-angle-left text-xs text-secondary"></i> <span
+                                    data-i18n-key="footer_univ_link3">البريد المهني</span></a></li>
+                        <li><a href="https://depot.univ-msila.dz/home" target="_blank"
+                                class="text-gray-400 hover:text-white hover:-translate-x-2 transition-all text-sm flex items-center gap-2"><i
+                                    class="fa-solid fa-angle-left text-xs text-secondary"></i> <span
+                                    data-i18n-key="footer_univ_link4">المستودع المؤسساتي
+                                    (DSpace)</span></a></li>
+                        <li><a href="https://www.univ-msila.dz/site/elearning/" target="_blank"
+                                class="text-gray-400 hover:text-white hover:-translate-x-2 transition-all text-sm flex items-center gap-2"><i
+                                    class="fa-solid fa-angle-left text-xs text-secondary"></i> <span
+                                    data-i18n-key="footer_univ_link5">منصة التعليم عن بعد</span></a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Column 3 (Innovation & Entrepreneurship Ecosystem) -->
+                <div>
+                    <h3 class="text-white font-bold text-lg mb-6 relative inline-block">بيئة الابتكار
+                        والمقاولاتية
+                        <span class="absolute -bottom-2 right-0 w-1/2 h-0.5 bg-secondary"></span>
+                    </h3>
+                    <ul class="space-y-3 mt-4">
+                        <li><a href="https://www.univ-msila.dz/site/blue/" target="_blank"
+                                class="text-gray-400 hover:text-white hover:-translate-x-2 transition-all text-sm flex items-center gap-2"><i
+                                    class="fa-solid fa-angle-left text-xs text-secondary"></i> <span data-i18n-key="footer_ecosystem_link1">مكتب الربط بالجامعة
+                                والمؤسسات (BLEU)</span></a></li>
+                        <li><a href="https://www.univ-msila.dz/site/%d9%85%d8%b1%d9%83%d8%b2-%d8%af%d8%b9%d9%85-%d8%a7%d9%84%d8%aa%d9%83%d9%86%d9%88%d9%84%d9%88%d8%ac%d9%8a%d8%a7-%d9%88%d8%a7%d9%84%d8%a7%d8%a8%d8%aa%d9%83%d8%a7%d8%b1/"
+                                target="_blank"
+                                class="text-gray-400 hover:text-white hover:-translate-x-2 transition-all text-sm flex items-center gap-2"><i
+                                    class="fa-solid fa-angle-left text-xs text-secondary"></i> <span data-i18n-key="footer_ecosystem_link2">مركز دعم التكنولوجيا
+                                والابتكار (CATI)</span></a></li>
+                        <li><a href="https://www.univ-msila.dz/site/cde/" target="_blank"
+                                class="text-gray-400 hover:text-white hover:-translate-x-2 transition-all text-sm flex items-center gap-2"><i
+                                    class="fa-solid fa-angle-left text-xs text-secondary"></i> <span data-i18n-key="footer_ecosystem_link3">مركز تطوير المقاولاتية
+                                (CDE)</span></a></li>
+                        <li><a href="https://www.univ-msila.dz/site/%d8%a8%d8%af%d8%a7%d8%b1-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a/"
+                                target="_blank"
+                                class="text-gray-400 hover:text-white hover:-translate-x-2 transition-all text-sm flex items-center gap-2"><i
+                                    class="fa-solid fa-angle-left text-xs text-secondary"></i> <span data-i18n-key="footer_ecosystem_link4">دار الذكاء الاصطناعي</span></a>
+                        </li>
+                        <li><a href="https://business-seed.mesrs.dz/" target="_blank"
+                                class="text-gray-400 hover:text-white hover:-translate-x-2 transition-all text-sm flex items-center gap-2"><i
+                                    class="fa-solid fa-angle-left text-xs text-secondary"></i> <span data-i18n-key="footer_ecosystem_link5">حاضنة الأعمال الرقمية
+                                (الوزارة)</span></a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4 (Social & Media) -->
+                <div>
+                    <h3 class="text-white font-bold text-lg mb-6 relative inline-block">تواصل معنا
+                        <span class="absolute -bottom-2 right-0 w-1/2 h-0.5 bg-secondary"></span>
+                    </h3>
+                    <p class="text-gray-400 text-sm mb-4 mt-4" data-i18n-key="footer_social_p">تابع أحدث الفعاليات والورشات
+                        عبر منصاتنا:</p>
+                    <div class="flex flex-wrap gap-3 mb-6">
+                        <a href="https://web.facebook.com/profile.php?id=100057652890846" target="_blank"
+                            class="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-primary-600 hover:text-white hover:-translate-y-1 transition-all"><i
+                                class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://web.facebook.com/profile.php?id=61586674377542" target="_blank"
+                            class="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-primary-600 hover:text-white hover:-translate-y-1 transition-all"><i
+                                class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://youtube.com/@projectincubateur?si=hxpIJpDzqtbeZdQi" target="_blank"
+                            class="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-red-600 hover:text-white hover:-translate-y-1 transition-all"><i
+                                class="fa-brands fa-youtube"></i></a>
+                        <a href="http://media.univ-msila.dz/bis/" target="_blank"
+                            class="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-secondary hover:text-gray-900 hover:-translate-y-1 transition-all"><i
+                                class="fa-solid fa-globe"></i></a>
+                        <a href="https://media.univ-msila.dz/webtv/" target="_blank"
+                            class="w-10 h-10 rounded-lg bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-primary-600 hover:text-white hover:-translate-y-1 transition-all"><i
+                                class="fa-solid fa-tv"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-gray-500 text-sm" data-i18n-key="copyright">برمجة و تصميم الطالب مصطفاوي المهدي -2026 ©</p>
+                <div class="flex gap-4 text-sm">
+                    <a href="https://www.univ-msila.dz/site/wp-content/uploads/2026/03/%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A-%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D9%84%D8%A9-2026.pdf"
+                        target="_blank" class="text-gray-500 hover:text-white transition-colors"
+                        data-i18n-key="footer_internal_link">النظام الداخلي
+                        للجامعة</a>
+                    <a href="https://www.univ-msila.dz/site/wp-content/uploads/2024/07/Charte_UMBM2023AR.pdf"
+                        target="_blank" class="text-gray-500 hover:text-white transition-colors"
+                        data-i18n-key="footer_it_charter_link">ميثاق الإعلام الآلي</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <!-- Particles JS -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <!-- Vanta JS & Three JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.waves.min.js"></script>
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <!-- AOS Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100,
+        });
+    </script>
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+
+    <!-- Vanta Initialization -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            if (typeof VANTA !== 'undefined') {
+                window.vantaEffect = VANTA.WAVES({
+                    el: "#vanta-bg",
+                    mouseControls: true,
+                    touchControls: true,
+                    gyroControls: false,
+                    minHeight: 200.00,
+                    minWidth: 200.00,
+                    scale: 1.00,
+                    scaleMobile: 1.00,
+                    color: 0x0ea5e9, // Light Blue
+                    shininess: 45.00,
+                    waveHeight: 20.00,
+                    waveSpeed: 0.80,
+                    zoom: 0.75
+                });
+                
+                // Toggle dark mode colors for Vanta
+                const themeObserver = new MutationObserver(() => {
+                    if (document.body.classList.contains('dark')) {
+                        window.vantaEffect.setOptions({
+                            color: 0x0369a1 // Dark Blue
+                        });
+                    } else {
+                        window.vantaEffect.setOptions({
+                            color: 0x0ea5e9 // Light Blue
+                        });
+                    }
+                });
+                themeObserver.observe(document.body, { attributes: true, attributeFilter: ['class'] });
+                
+                // Set initial color based on theme
+                if (document.body.classList.contains('dark')) {
+                    window.vantaEffect.setOptions({ color: 0x0369a1 });
+                } else {
+                    window.vantaEffect.setOptions({ color: 0x0ea5e9 });
+                }
+            }
+        });
+    </script>
+
+    <!-- GLightbox JS -->
+    <script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/js/glightbox.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            if(typeof GLightbox !== 'undefined') {
+                const lightbox = GLightbox({
+                    selector: '.glightbox',
+                    touchNavigation: true,
+                    loop: true,
+                    zoomable: true
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>
